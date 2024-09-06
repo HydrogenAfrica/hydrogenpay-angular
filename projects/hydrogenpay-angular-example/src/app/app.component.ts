@@ -14,8 +14,7 @@ export class AppComponent {
     email: 'test@emaildomain.com',
     customerName: 'test test',
     amount: 500,
-    token: 'XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX', // replace this with your own public key from your Merchant Dashboard
-    mode: 'TEST',
+    apiKey: 'XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX', // replace this with your apikey
     isRecurring: false,
     frequency: 1,
     endDate: '2025-11-01',
