@@ -11,7 +11,7 @@ export class AppComponent {
   options = {
     currency: 'NGN',
     description: 'TEST',
-    email: 'inspiron.amos@gmail.com',
+    email: 'user@example.com',
     customerName: 'test test',
     amount: 5,
     apiKey: "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX", //"XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",//'XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX', //XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX', // replace this with your apikey
