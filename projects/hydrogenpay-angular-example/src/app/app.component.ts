@@ -14,7 +14,7 @@ export class AppComponent {
     email: 'inspiron.amos@gmail.com',
     customerName: 'test test',
     amount: 5,
-    apiKey: "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX", //"XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",//'XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX', //XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX', // replace this with your apikey
+    apiKey:  'XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX', // replace this with your apikey
     isRecurring: false,
     frequency: 5,
     endDate: '2026-05-09',
