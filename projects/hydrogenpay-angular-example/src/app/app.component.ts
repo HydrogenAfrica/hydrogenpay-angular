@@ -14,7 +14,7 @@ export class AppComponent {
     email: 'user@example.com',
     customerName: 'test test',
     amount: 5,
-    apiKey:  'XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX', // replace this with your apikey
+    apiKey:  'PK_TEST_XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX', // replace this with your apikey
     isRecurring: false,
     frequency: 5,
     endDate: '2026-05-09',
