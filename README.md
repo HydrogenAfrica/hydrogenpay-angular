@@ -82,7 +82,7 @@ export class AppComponent {
     email: "test@emaildomain.com", // REQUIRED
     customerName: "test test", // REQUIRED
     amount: 500, // REQUIRED
-    apiKey: "PK_TEST_XXXXXXXXXXXXXXX", // REQUIRED
+    apiKey: "PK_TEST_XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX", // REQUIRED
     mode: "TEST", // REQUIRED
     isRecurring: false, // OPTIONAL
     frequency: 1, // OPTIONAL
